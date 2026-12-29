@@ -1,0 +1,5 @@
+#pragma once
+// EUIs least significant byte first, AppKey most significant byte first.
+const uint8_t joinEui[8] PROGMEM = {};
+const uint8_t devEui[8] PROGMEM = {};
+const uint8_t appKey[16] PROGMEM = {};
